@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Development Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>WebDev Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#quiz" class="nav-link">Quiz</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#weather" class="nav-link">Weather</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#carousel" class="nav-link">Carousel</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#todo" class="nav-link">To-Do</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#products" class="nav-link">Products</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <div class="container">
+                <h1>Welcome to My Interactive Portfolio</h1>
+                <p>This is a comprehensive demonstration of HTML, CSS, and JavaScript skills including responsive design, API integration, interactive components, and dynamic content manipulation.</p>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Interactive Quiz</h3>
+                        <p>Test your knowledge with dynamic questions</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-cloud-sun"></i>
+                        <h3>Weather API</h3>
+                        <p>Real-time weather data integration</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-images"></i>
+                        <h3>Image Carousel</h3>
+                        <p>Smooth image rotation and navigation</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-edit"></i>
+                        <h3>Contact Form</h3>
+                        <p>Interactive form with validation</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-tasks"></i>
+                        <h3>To-Do List</h3>
+                        <p>Dynamic task management</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Works on all devices</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Full-Stack Web Developer</h3>
+                        <p>I'm a passionate web developer with expertise in modern web technologies. I love creating interactive, responsive, and user-friendly applications that provide exceptional user experiences.</p>
+                        
+                        <div class="skills-section">
+                            <h4>Technical Skills</h4>
+                            <div class="skills-grid">
+                                <div class="skill-category">
+                                    <h5>Frontend Development</h5>
+                                    <ul>
+                                        <li>HTML5 & CSS3</li>
+                                        <li>JavaScript (ES6+)</li>
+                                        <li>React.js</li>
+                                        <li>Responsive Design</li>
+                                    </ul>
+                                </div>
+                                <div class="skill-category">
+                                    <h5>Backend Development</h5>
+                                    <ul>
+                                        <li>Node.js</li>
+                                        <li>Express.js</li>
+                                        <li>MongoDB</li>
+                                        <li>RESTful APIs</li>
+                                    </ul>
+                                </div>
+                                <div class="skill-category">
+                                    <h5>Tools & Technologies</h5>
+                                    <ul>
+                                        <li>Git & GitHub</li>
+                                        <li>VS Code</li>
+                                        <li>Figma</li>
+                                        <li>Chrome DevTools</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="experience-section">
+                            <h4>Experience</h4>
+                            <div class="experience-timeline">
+                                <div class="experience-item">
+                                    <div class="experience-year">2024</div>
+                                    <div class="experience-content">
+                                        <h5>Web Development Intern</h5>
+                                        <p>Developed interactive web applications using HTML, CSS, and JavaScript. Created responsive designs and implemented API integrations.</p>
+                                    </div>
+                                </div>
+                                <div class="experience-item">
+                                    <div class="experience-year">2023</div>
+                                    <div class="experience-content">
+                                        <h5>Freelance Web Developer</h5>
+                                        <p>Built custom websites for small businesses, focusing on user experience and modern design principles.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="./Images/myPhoto.jpeg" alt="Profile Photo" class="profile-photo">
+                        <div class="contact-info">
+                            <h4>Get In Touch</h4>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>your.email@example.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Your City, Country</span>
+                            </div>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>My Projects</h2>
+                <p>Here are some of the projects I've worked on, showcasing my skills in web development and design.</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=10" alt="E-commerce Website">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-commerce Website</h3>
+                            <p>A fully responsive e-commerce platform with shopping cart, user authentication, and payment integration.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=11" alt="Task Management App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Management App</h3>
+                            <p>A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=12" alt="Weather Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Weather Dashboard</h3>
+                            <p>An interactive weather dashboard with location-based forecasts, charts, and historical data visualization.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">API</span>
+                                <span class="tech-tag">Chart.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=13" alt="Portfolio Website">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Interactive Portfolio</h3>
+                            <p>This responsive portfolio website featuring multiple interactive components, dark mode, and smooth animations.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=14" alt="Blog Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Blog Platform</h3>
+                            <p>A content management system for bloggers with rich text editor, comment system, and SEO optimization.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://picsum.photos/400/250?random=15" alt="Social Media App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Social Media App</h3>
+                            <p>A social networking application with real-time messaging, photo sharing, and user profiles.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Redux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="container">
+                <h2>Interactive Web Development Quiz</h2>
+                <p>Test your knowledge of HTML, CSS, and JavaScript with this interactive quiz!</p>
+                
+                <div class="quiz-container">
+                    <div id="quizStart" class="quiz-start">
+                        <h3>Ready to test your skills?</h3>
+                        <p>This quiz contains 10 questions about web development fundamentals.</p>
+                        <button id="startQuizBtn" class="quiz-btn primary">
+                            <i class="fas fa-play"></i>
+                            Start Quiz
+                        </button>
+                    </div>
+                    
+                    <div id="quizContent" class="quiz-content" style="display: none;">
+                        <div class="quiz-header">
+                            <div class="quiz-progress">
+                                <span id="currentQuestion">1</span> / <span id="totalQuestions">10</span>
+                            </div>
+                            <div class="quiz-timer">
+                                <i class="fas fa-clock"></i>
+                                <span id="timer">60</span>s
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-question">
+                            <h3 id="questionText">Question text will appear here</h3>
+                            <div id="questionOptions" class="quiz-options">
+                                <!-- Options will be populated dynamically -->
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-navigation">
+                            <button id="prevBtn" class="quiz-btn secondary" disabled>
+                                <i class="fas fa-arrow-left"></i>
+                                Previous
+                            </button>
+                            <button id="nextBtn" class="quiz-btn primary">
+                                Next
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="quizResults" class="quiz-results" style="display: none;">
+                        <h3>Quiz Complete!</h3>
+                        <div class="results-summary">
+                            <div class="score-circle">
+                                <span id="finalScore">0</span>%
+                            </div>
+                            <p id="scoreMessage">Great job!</p>
+                        </div>
+                        <div class="results-details">
+                            <p>Correct Answers: <span id="correctAnswers">0</span> / <span id="totalAnswers">10</span></p>
+                            <p>Time Taken: <span id="timeTaken">0</span> seconds</p>
+                        </div>
+                        <button id="retakeQuizBtn" class="quiz-btn primary">
+                            <i class="fas fa-redo"></i>
+                            Take Quiz Again
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weather API Section -->
+        <section id="weather" class="section">
+            <div class="container">
+                <h2>Real-Time Weather Data</h2>
+                <p>Enter a city name to get current weather information using a public API.</p>
+                
+                <div class="weather-container">
+                    <div class="weather-search">
+                        <input type="text" id="cityInput" placeholder="Enter city name (e.g., London, New York)">
+                        <button id="searchWeatherBtn" class="weather-btn">
+                            <i class="fas fa-search"></i>
+                            Get Weather
+                        </button>
+                    </div>
+                    
+                    <div id="weatherResult" class="weather-result" style="display: none;">
+                        <div class="weather-card">
+                            <div class="weather-header">
+                                <h3 id="weatherCity">City Name</h3>
+                                <p id="weatherDate">Date</p>
+                            </div>
+                            <div class="weather-main">
+                                <div class="weather-icon">
+                                    <i id="weatherIcon" class="fas fa-sun"></i>
+                                </div>
+                                <div class="weather-temp">
+                                    <span id="weatherTemperature">25</span>°C
+                                </div>
+                                <div class="weather-desc">
+                                    <p id="weatherDescription">Clear sky</p>
+                                </div>
+                            </div>
+                            <div class="weather-details">
+                                <div class="weather-detail">
+                                    <i class="fas fa-thermometer-half"></i>
+                                    <span>Feels like: <span id="weatherFeelsLike">25</span>°C</span>
+                                </div>
+                                <div class="weather-detail">
+                                    <i class="fas fa-tint"></i>
+                                    <span>Humidity: <span id="weatherHumidity">60</span>%</span>
+                                </div>
+                                <div class="weather-detail">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Wind: <span id="weatherWind">5</span> km/h</span>
+                                </div>
+                                <div class="weather-detail">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Visibility: <span id="weatherVisibility">10</span> km</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="weatherError" class="weather-error" style="display: none;">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p id="errorMessage">City not found. Please try again.</p>
+                    </div>
+                    
+                    <div id="weatherLoading" class="weather-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Loading weather data...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Carousel Section -->
+        <section id="carousel" class="section">
+            <div class="container">
+                <h2>Interactive Image Carousel</h2>
+                <p>Navigate through images with smooth transitions and interactive controls.</p>
+                
+                <div class="carousel-container">
+                    <div class="carousel-wrapper">
+                        <div class="carousel-track" id="carouselTrack">
+                            <div class="carousel-slide">
+                                <img src="./Images/myPhoto.jpeg" alt="My Photo">
+                                <div class="slide-caption">
+                                    <h3>My Photo</h3>
+                                    <p>Professional headshot</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="https://picsum.photos/800/400?random=1" alt="Nature Scene 1">
+                                <div class="slide-caption">
+                                    <h3>Nature Beauty</h3>
+                                    <p>Scenic landscape photography</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="https://picsum.photos/800/400?random=2" alt="Nature Scene 2">
+                                <div class="slide-caption">
+                                    <h3>Mountain View</h3>
+                                    <p>Breathtaking mountain scenery</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="https://picsum.photos/800/400?random=3" alt="Nature Scene 3">
+                                <div class="slide-caption">
+                                    <h3>Ocean Waves</h3>
+                                    <p>Peaceful ocean landscape</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="https://picsum.photos/800/400?random=4" alt="Nature Scene 4">
+                                <div class="slide-caption">
+                                    <h3>Forest Path</h3>
+                                    <p>Serene forest walkway</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" id="carouselPrev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-btn next" id="carouselNext">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="carousel-indicators" id="carouselIndicators">
+                        <!-- Indicators will be generated dynamically -->
+                    </div>
+                    
+                    <div class="carousel-features">
+                        <button class="feature-btn" id="autoPlayBtn">
+                            <i class="fas fa-play"></i>
+                            Auto Play
+                        </button>
+                        <button class="feature-btn" id="fullscreenBtn">
+                            <i class="fas fa-expand"></i>
+                            Fullscreen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Form</h2>
+                <p>Fill out the form below to get in touch. All fields are validated for proper format.</p>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="project">Project Request</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <span class="checkmark"></span>
+                            Subscribe to newsletter
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+                
+                <div id="formSuccess" class="success-message" style="display: none;">
+                    <i class="fas fa-check-circle"></i>
+                    <p>Thank you! Your message has been sent successfully.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- To-Do List & Notes Section -->
+        <section id="todo" class="section">
+            <div class="container">
+                <h2>Task & Note Management</h2>
+                <p>Manage your tasks and take notes with local storage persistence. Your data is automatically saved!</p>
+                
+                <div class="task-notes-container">
+                    <!-- To-Do List -->
+                    <div class="todo-section">
+                        <h3><i class="fas fa-tasks"></i> To-Do List</h3>
+                        <div class="todo-container">
+                            <div class="todo-input-group">
+                                <input type="text" id="todoInput" placeholder="Enter a new task...">
+                                <button id="addTodoBtn" class="add-btn">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="todo-filters">
+                                <button class="filter-btn active" data-filter="all">All</button>
+                                <button class="filter-btn" data-filter="active">Active</button>
+                                <button class="filter-btn" data-filter="completed">Completed</button>
+                            </div>
+                            
+                            <ul id="todoList" class="todo-list">
+                                <!-- Tasks will be added here dynamically -->
+                            </ul>
+                            
+                            <div class="todo-stats">
+                                <span id="taskCount">0 tasks remaining</span>
+                                <button id="clearCompleted" class="clear-btn">Clear Completed</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notes Section -->
+                    <div class="notes-section">
+                        <h3><i class="fas fa-sticky-note"></i> Quick Notes</h3>
+                        <div class="notes-container">
+                            <div class="notes-input-group">
+                                <input type="text" id="noteTitle" placeholder="Note title...">
+                                <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+                                <button id="addNoteBtn" class="add-note-btn">
+                                    <i class="fas fa-plus"></i> Add Note
+                                </button>
+                            </div>
+                            
+                            <div class="notes-list" id="notesList">
+                                <!-- Notes will be added here dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2>Responsive Image Gallery</h2>
+                <p>Click on images to view them in full size. Add your own images using the upload feature!</p>
+                
+                <div class="gallery-controls">
+                    <input type="file" id="imageUpload" accept="image/*" multiple>
+                    <label for="imageUpload" class="upload-btn">
+                        <i class="fas fa-upload"></i>
+                        Upload Images
+                    </label>
+                </div>
+                
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item">
+                        <img src="./Images/myPhoto.jpeg" alt="My Photo" onclick="openModal(this.src)">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                        </div>
+                        <button class="gallery-delete" onclick="removeImage(this)" aria-label="Delete image">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                    <!-- More images will be added dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Listing Section -->
+        <section id="products" class="section">
+            <div class="container">
+                <h2>Product Showcase</h2>
+                <p>Browse our collection of products with advanced filtering and sorting options.</p>
+                
+                <div class="products-listing-container">
+                    <!-- Filters and Sorting -->
+                    <div class="products-controls">
+                        <div class="filters-section">
+                            <h3>Filters</h3>
+                            <div class="filter-group">
+                                <label for="categoryFilter">Category:</label>
+                                <select id="categoryFilter">
+                                    <option value="all">All Categories</option>
+                                    <option value="electronics">Electronics</option>
+                                    <option value="clothing">Clothing</option>
+                                    <option value="books">Books</option>
+                                    <option value="home">Home & Garden</option>
+                                    <option value="sports">Sports</option>
+                                </select>
+                            </div>
+                            
+                            <div class="filter-group">
+                                <label for="priceRange">Price Range:</label>
+                                <select id="priceRange">
+                                    <option value="all">All Prices</option>
+                                    <option value="0-25">$0 - $25</option>
+                                    <option value="25-50">$25 - $50</option>
+                                    <option value="50-100">$50 - $100</option>
+                                    <option value="100+">$100+</option>
+                                </select>
+                            </div>
+                            
+                            <div class="filter-group">
+                                <label for="ratingFilter">Minimum Rating:</label>
+                                <select id="ratingFilter">
+                                    <option value="0">All Ratings</option>
+                                    <option value="4">4+ Stars</option>
+                                    <option value="3">3+ Stars</option>
+                                    <option value="2">2+ Stars</option>
+                                </select>
+                            </div>
+                            
+                            <button id="clearFilters" class="clear-filters-btn">Clear All Filters</button>
+                        </div>
+                        
+                        <div class="sorting-section">
+                            <h3>Sort By</h3>
+                            <div class="sort-group">
+                                <select id="sortBy">
+                                    <option value="name">Name (A-Z)</option>
+                                    <option value="name-desc">Name (Z-A)</option>
+                                    <option value="price">Price (Low to High)</option>
+                                    <option value="price-desc">Price (High to Low)</option>
+                                    <option value="rating">Rating (High to Low)</option>
+                                    <option value="newest">Newest First</option>
+                                </select>
+                            </div>
+                            
+                            <div class="view-options">
+                                <button id="gridView" class="view-btn active" data-view="grid">
+                                    <i class="fas fa-th"></i> Grid
+                                </button>
+                                <button id="listView" class="view-btn" data-view="list">
+                                    <i class="fas fa-list"></i> List
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Products Display -->
+                    <div class="products-display">
+                        <div class="products-header">
+                            <span id="productsCount">Loading products...</span>
+                            <div class="search-box">
+                                <input type="text" id="searchInput" placeholder="Search products...">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                        
+                        <div id="productsGrid" class="products-grid">
+                            <!-- Products will be loaded here -->
+                        </div>
+                        
+                        <div id="noProducts" class="no-products" style="display: none;">
+                            <i class="fas fa-search"></i>
+                            <h3>No products found</h3>
+                            <p>Try adjusting your filters or search terms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
